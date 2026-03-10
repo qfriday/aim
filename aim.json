@@ -1,0 +1,274 @@
+{
+  "id": "4e4eb04b-cd28-4557-9daf-c651b2492dbd",
+  "type": "Project",
+  "name": "AIM",
+  "description": "Core FS Model",
+  "owner": "Senya",
+  "createdAt": "2026-03-10T08:20:52.899Z",
+  "currentDiagramType": "ClassDiagram",
+  "diagrams": {
+    "ClassDiagram": {
+      "id": "4d3ebea0-0817-48e2-8099-eddb09d90bb4",
+      "title": "Class Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "ClassDiagram",
+        "size": {
+          "width": 800,
+          "height": 840
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {
+          "68232580-d513-48b9-8f1f-bd2dbc2bdedc": {
+            "id": "68232580-d513-48b9-8f1f-bd2dbc2bdedc",
+            "name": "Business Model Object",
+            "type": "AbstractClass",
+            "owner": null,
+            "bounds": {
+              "x": -380,
+              "y": -400,
+              "width": 200,
+              "height": 80
+            },
+            "attributes": [
+              "a7b0eb6a-6ca8-4c01-9755-070a2a0c8a4f"
+            ],
+            "methods": []
+          },
+          "a7b0eb6a-6ca8-4c01-9755-070a2a0c8a4f": {
+            "id": "a7b0eb6a-6ca8-4c01-9755-070a2a0c8a4f",
+            "name": "typename",
+            "type": "ClassAttribute",
+            "owner": "68232580-d513-48b9-8f1f-bd2dbc2bdedc",
+            "bounds": {
+              "x": -379.5,
+              "y": -359.5,
+              "width": 199,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": "",
+            "isOptional": false
+          },
+          "b12402c3-14f7-4e68-bcd1-7bdebe55972b": {
+            "id": "b12402c3-14f7-4e68-bcd1-7bdebe55972b",
+            "name": "Category",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": 140,
+              "y": -400,
+              "width": 160,
+              "height": 70
+            },
+            "attributes": [
+              "aa88e7e4-7f47-4885-97a6-97d3bd60d851"
+            ],
+            "methods": []
+          },
+          "aa88e7e4-7f47-4885-97a6-97d3bd60d851": {
+            "id": "aa88e7e4-7f47-4885-97a6-97d3bd60d851",
+            "name": "name",
+            "type": "ClassAttribute",
+            "owner": "b12402c3-14f7-4e68-bcd1-7bdebe55972b",
+            "bounds": {
+              "x": 140.5,
+              "y": -359.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": "",
+            "isOptional": false
+          }
+        },
+        "relationships": {
+          "699db76e-c3c4-4ef4-b1c6-8b72c2038895": {
+            "id": "699db76e-c3c4-4ef4-b1c6-8b72c2038895",
+            "name": "",
+            "type": "ClassBidirectional",
+            "owner": null,
+            "bounds": {
+              "x": -180,
+              "y": -375,
+              "width": 320,
+              "height": 49.65625
+            },
+            "path": [
+              {
+                "x": 0,
+                "y": 10
+              },
+              {
+                "x": 320,
+                "y": 10
+              }
+            ],
+            "source": {
+              "direction": "Right",
+              "element": "68232580-d513-48b9-8f1f-bd2dbc2bdedc",
+              "multiplicity": "0..n",
+              "role": "categorises"
+            },
+            "target": {
+              "direction": "Left",
+              "element": "b12402c3-14f7-4e68-bcd1-7bdebe55972b",
+              "multiplicity": "0..n",
+              "role": "membership"
+            },
+            "isManuallyLayouted": false
+          }
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-03-10T08:38:08.965Z"
+    },
+    "ObjectDiagram": {
+      "id": "311c3dbf-162c-43c1-81a6-27f1a3da0039",
+      "title": "Object Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "ObjectDiagram",
+        "size": {
+          "width": 1400,
+          "height": 740
+        },
+        "elements": {},
+        "relationships": {},
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-03-10T08:20:52.899Z"
+    },
+    "StateMachineDiagram": {
+      "id": "c94c7ed1-2661-442e-afb6-cef53f652a6f",
+      "title": "State Machine Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "StateMachineDiagram",
+        "size": {
+          "width": 1400,
+          "height": 740
+        },
+        "elements": {},
+        "relationships": {},
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-03-10T08:20:52.899Z"
+    },
+    "AgentDiagram": {
+      "id": "a7f53e91-a9bd-450c-8138-5bd2b1db2dd3",
+      "title": "Agent Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "AgentDiagram",
+        "size": {
+          "width": 1400,
+          "height": 740
+        },
+        "elements": {},
+        "relationships": {},
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-03-10T08:20:52.899Z"
+    },
+    "UserDiagram": {
+      "id": "f97ae519-8915-414f-b346-8101f09d90e6",
+      "title": "User Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "UserDiagram",
+        "size": {
+          "width": 1400,
+          "height": 740
+        },
+        "elements": {},
+        "relationships": {},
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-03-10T08:20:52.899Z"
+    },
+    "GUINoCodeDiagram": {
+      "id": "d6fa5476-a0b0-481f-8d82-cc21a36c205a",
+      "title": "GUI Diagram",
+      "model": {
+        "pages": [
+          {
+            "name": "Home",
+            "frames": [
+              {
+                "component": {
+                  "type": "wrapper",
+                  "stylable": [
+                    "background",
+                    "background-color",
+                    "background-image",
+                    "background-repeat",
+                    "background-attachment",
+                    "background-position",
+                    "background-size"
+                  ],
+                  "components": [],
+                  "head": {
+                    "type": "head"
+                  },
+                  "docEl": {
+                    "tagName": "html"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "styles": [],
+        "assets": [],
+        "symbols": [],
+        "version": "0.21.13"
+      },
+      "lastUpdate": "2026-03-10T08:20:52.899Z"
+    },
+    "QuantumCircuitDiagram": {
+      "id": "bc1565c7-e610-4612-9ab5-c05d6c7585e7",
+      "title": "Quantum Circuit",
+      "model": {
+        "cols": [],
+        "gates": [],
+        "gateMetadata": {},
+        "initialStates": [],
+        "version": "1.0.0"
+      },
+      "lastUpdate": "2026-03-10T08:20:52.899Z"
+    }
+  },
+  "settings": {
+    "defaultDiagramType": "ClassDiagram",
+    "autoSave": true,
+    "collaborationEnabled": false
+  }
+}
